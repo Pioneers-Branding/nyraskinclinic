@@ -156,7 +156,12 @@
 
                 <div class="copyright-item">
                     <span>Copyright @2021 Design & Developed by <a href="https://brandingpioneers.com/" target="_blank">BrandingPioneers</a></span>
-                     <a href="policy.php" style="float:right;" class="policycheck">Policy</a>
+                     <span style="float:right;">
+                        <a href="policy.php" class="policycheck">Practice Policies</a> &nbsp;|&nbsp;
+                        <a href="privacy-policy.php">Privacy Policy</a> &nbsp;|&nbsp;
+                        <a href="privacy-policy-hi.php" lang="hi">गोपनीयता नीति</a> &nbsp;|&nbsp;
+                        <a href="data-request.php">Your Data Rights</a>
+                     </span>
                 </div>
                 
                

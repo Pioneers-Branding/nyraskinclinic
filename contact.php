@@ -172,7 +172,9 @@
                             <!--        </label>-->
                             <!--    </div>-->
                             <!--</div>-->
-                            
+
+                            <?php include 'consent-block.php'; ?>
+
                             <div class="col-lg-12">
                                 <div class="text-center">
                                     <button type="submit" name="submit" class="btn common-btn two">Submit</button>

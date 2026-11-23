@@ -669,6 +669,7 @@
         
 <div class="container-fluid text-center pb-100" style="background-color:#fff2f4; padding-top: 50px;">
     <h4 class="mb-4 font-weight-bold" style="padding-top:20px;color:black">What Our Client Say</h4>
+    <p style="font-size:13px;color:#666;margin:-10px auto 20px;max-width:640px">Reviews shared by our patients on Google. Wrote one and want it removed from this page? <a href="data-request.php?type=remove-review" style="text-decoration:underline">Let us know</a> and we will take it down.</p>
     <div class="owl-carousel owl-theme">
         <div class="item first prev">
             <div class="card border-0 py-3 px-4">

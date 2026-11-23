@@ -38,9 +38,9 @@
                                     <div class="help-block with-errors"></div>
                                 </div>
                             </div>
-    
-                           
-                            
+
+                            <?php include __DIR__ . '/consent-block.php'; ?>
+
                             <div class="col-lg-12">
                                 <div class="text-center">
                                     <button type="submit" name="submit" class="btn common-btn two">Send Message</button>
